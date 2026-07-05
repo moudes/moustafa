@@ -12,7 +12,7 @@ export const profile = {
   footerText: "Building growth-focused digital experiences, ecommerce systems, and performance marketing engines.",
 };
 
-export const brands = ["IYS", "MLAMEH", "STJEANS", "EDURA", "TELUXY", "ENKENDLE"];
+export const brands = ["InYourShoe", "MLAMEH", "STENG", "EduraAPP", "TELUXY", "ENKENDLE", "A2Z", "Cleo", "KHATOON", "DOOS", "SEEC", "View Water", "1718Coffee"];
 
 export const strengths = [
   {
