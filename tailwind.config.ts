@@ -33,6 +33,7 @@ const config: Config = {
         "margin-mobile": "20px",
         "section-gap": "80px",
         "container-max": "800px",
+        "container-wide": "1120px",
         "element-gap": "16px",
         gutter: "24px",
       },
