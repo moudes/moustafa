@@ -10,7 +10,7 @@ export default function HomePage() {
   return (
     <>
       <Header />
-      <main className="pb-24 pt-16">
+      <main className="pb-24 pt-16 md:pb-0">
         <Hero />
         <BrandMarquee />
         <CoreStrengths />

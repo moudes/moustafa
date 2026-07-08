@@ -1,6 +1,6 @@
 # Digital CV Next.js Rebuild
 
-A cleaned Next.js + Tailwind rebuild of the Stitch HTML design.
+A cleaned, mobile-first Next.js + Tailwind rebuild of the Stitch HTML design.
 
 ## Run locally
 
@@ -21,6 +21,29 @@ Most editable website text is inside:
 
 ```text
 src/data/content.ts
+```
+
+## Editable brand / logo section
+
+The brand marquee supports text fallback, logo images, and clickable brands.
+
+Example:
+
+```ts
+{
+  name: "In Your Shoe",
+  shortName: "IYS",
+  logoSrc: "/logos/iys.svg",
+  href: "https://example.com"
+}
+```
+
+If `logoSrc` is missing, the section shows `shortName` or `name` as text. If `href` is added, the brand becomes clickable.
+
+Place logo files in:
+
+```text
+public/logos/
 ```
 
 ## Add CV PDF
